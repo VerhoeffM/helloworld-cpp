@@ -1,5 +1,5 @@
 #include iostream;
 
-main() {
+void main() {
     print ("Hello World");
 }
